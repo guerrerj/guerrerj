@@ -5,7 +5,7 @@ Machine learning engineer working on **medical imaging deep learning** and **age
 **Currently** — Software Engineer (ML/AI) at StarFish Medical. Lead developer of a 3D deep learning segmentation model supporting a Class II/III surgical navigation product, owned end-to-end from architecture through validation, failure-mode characterization, and 510(k)-pathway documentation. Also design and ship agentic LLM systems for medical device engineering workflows.
 
 **Research** — MSc, University of Victoria. First author on a scoping review mapping large language model applications in hazard analysis and risk assessment across nine safety-critical domains. Protocol registered on OSF; targeting peer-reviewed publication.
-→ [Protocol on OSF]([ADD_YOUR_OSF_LINK](https://osf.io/6hwkm/overview))
+→ [Protocol on OSF](https://osf.io/6hwkm/overview)
 
 **Background** — 5+ years in hard real-time safety-critical C++ (QNX Neutrino RTOS, MISRA C++:2023) under IEC 62304 Class C lifecycle, including real-time computer vision and embedded Linux platforms.
 
