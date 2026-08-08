@@ -19,7 +19,7 @@ Evidence and evaluation discipline for ML in high-assurance settings: what it ta
 
 ---
 
-📍 Victoria, BC · ✉️ jose.guerrero10@yahoo.com · [LinkedIn]([ADD_YOUR_LINKEDIN_URL](https://www.linkedin.com/in/jose-guerrero-ml/))
+📍 Victoria, BC · ✉️ jose.guerrero10@yahoo.com · [LinkedIn]([https://www.linkedin.com/in/jose-guerrero-ml/]())
 <!--
 **guerrerj/guerrerj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
